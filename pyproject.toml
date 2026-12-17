@@ -1,0 +1,12 @@
+[project]
+name = "batch-unzipper"
+version = "1.0.0"
+description = "A simple desktop utility to extract multiple ZIP archives."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [{ name = "Nikhil Sharma" }]
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
